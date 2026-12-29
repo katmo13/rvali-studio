@@ -9,13 +9,15 @@ Windows and Linux.
 
 ## Download
 
+The first version comes here in January 2027. Until then, these links don't work yet.
+
 - **Windows 10 or 11**: [rvali-studio-setup.exe](https://github.com/katmo13/rvali-studio/releases/latest/download/rvali-studio-setup.exe).
   Windows may warn about an unknown publisher, because the installer isn't signed. Press "More info", then "Run anyway".
 - **Linux** (Ubuntu 24.04, Debian 13, Fedora 40 or newer, 64 bit Intel or AMD):
   [rvali-studio-linux.run](https://github.com/katmo13/rvali-studio/releases/latest/download/rvali-studio-linux.run). In the
   folder of the download, run `sh rvali-studio-linux.run`.
 
-No administrator password is needed. The app tells you when a new version is out, and installs it if you want.
+No administrator password is needed. The app tells you when a new version is out.
 
 ## Feedback
 
